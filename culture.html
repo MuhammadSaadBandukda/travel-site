@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Culture | Explore Pakistan</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Page Specific Styles -->
+    <style>
+      .tabs {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 30px;
+        flex-wrap: wrap;
+      }
+
+      .tabs button {
+        padding: 12px 25px;
+        border: none;
+        border-radius: 25px;
+        background: #01411c;
+        color: white;
+        font-weight: 500;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .tabs button.active,
+      .tabs button:hover {
+        background: #d4af37;
+        color: black;
+      }
+
+      .tab-content {
+        display: none;
+      }
+
+      .tab-content.active {
+        display: block;
+      }
+
+      .culture-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+      }
+
+      .culture-item {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .culture-item img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+
+      .culture-item div {
+        padding: 15px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="logo">Explore Pakistan</div>
+
+      <!-- Hamburger Icon -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="culture.html" style="color: #d4af37;">Culture</a></li>
+        <li><a href="tips.html">Travel Tips</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </header>
+
+    <section class="section page-header">
+      <h2>Culture of Pakistan</h2>
+      <p>
+        Pakistan’s culture is a blend of traditions, festivals, hospitality, and
+        world-famous cuisine.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="tabs">
+        <button class="active" onclick="openTab('festivals', this)">
+          Festivals
+        </button>
+        <button onclick="openTab('food', this)">Food</button>
+        <button onclick="openTab('traditions', this)">Traditions</button>
+      </div>
+
+      <!-- FESTIVALS -->
+      <div id="festivals" class="tab-content active">
+        <div class="card-grid">
+          <div class="card">
+            <img src="images/eid.jpg" alt="Eid-ul-Fitr" />
+            <div class="card-content">
+              <h3>Eid-ul-Fitr</h3>
+              <p>A religious festival celebrated after Ramadan.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/eid2.jpg" alt="Independence Day" />
+            <div class="card-content">
+              <h3>Eid ul Adha</h3>
+              <p>Celebrated on 10th Zilhajja with religious pride.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/milad.jpg" alt="Independence Day" />
+            <div class="card-content">
+              <h3>Eid e Milad un Nabi</h3>
+              <p>
+                Celebrated on 12th Rabi ul Awal with national and religious
+                pride.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/independence.jpg" alt="Independence Day" />
+            <div class="card-content">
+              <h3>Independence Day</h3>
+              <p>Celebrated on 14th August with national pride.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOD -->
+      <div id="food" class="tab-content">
+        <div class="card-grid">
+          <div class="card">
+            <img src="images/biryani.jpg" alt="Biryani" />
+            <div class="card-content">
+              <h3>Biryani</h3>
+              <p>Spicy rice dish loved across Pakistan.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/nihari.jpg" alt="Nihari" />
+            <div class="card-content">
+              <h3>Nihari</h3>
+              <p>A traditional slow-cooked meat dish.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/karahi.jpg" alt="Nihari" />
+            <div class="card-content">
+              <h3>Karahii</h3>
+              <p>A traditional high-cooked meat dish.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/charga.jpg" alt="Nihari" />
+            <div class="card-content">
+              <h3>Charga</h3>
+              <p>A traditional dish made with meat and spices.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRADITIONS -->
+      <div id="traditions" class="tab-content">
+        <div class="card-grid">
+          <div class="card">
+            <img src="images/hospitality.jpg" alt="Hospitality" />
+            <div class="card-content">
+              <h3>Hospitality</h3>
+              <p>Guests are treated with great respect and warmth.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="images/clothing.jpg" alt="Traditional Clothing" />
+            <div class="card-content">
+              <h3>Traditional Clothing</h3>
+              <p>Shalwar Kameez is the national dress.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Explore Pakistan</p>
+    </footer>
+
+    <script>
+      function openTab(tabId, btn) {
+        document.querySelectorAll(".tab-content").forEach((tab) => {
+          tab.classList.remove("active");
+        });
+
+        document.querySelectorAll(".tabs button").forEach((button) => {
+          button.classList.remove("active");
+        });
+
+        document.getElementById(tabId).classList.add("active");
+        btn.classList.add("active");
+      }
+
+      const hamburger = document.getElementById("hamburger");
+      const navLinks = document.getElementById("nav-links");
+
+      hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>

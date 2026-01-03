@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Pakistan</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="logo">Explore Pakistan</div>
+
+      <!-- Hamburger Icon -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" style="color: #d4af37;">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="culture.html">Culture</a></li>
+        <li><a href="tips.html">Travel Tips</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <h1>Experience Pakistan</h1>
+      <p>Mountains • Culture • Heritage • Hospitality</p>
+      <a href="destinations.html" class="btn">Explore Destinations</a>
+    </section>
+
+    <!-- FEATURED DESTINATIONS -->
+    <section class="section">
+      <h2>Featured Destinations</h2>
+
+      <div class="card-grid">
+        <!-- Hunza -->
+        <div class="card">
+          <img src="images/hunza.jpg" alt="Hunza Valley" />
+          <div class="card-content">
+            <h3>Hunza Valley</h3>
+            <p>Peaceful valleys surrounded by majestic mountains.</p>
+          </div>
+        </div>
+
+        <!-- Lahore -->
+        <div class="card">
+          <img src="images/lahore.jpg" alt="Lahore" />
+          <div class="card-content">
+            <h3>Lahore</h3>
+            <p>The cultural heart of Pakistan with rich history.</p>
+          </div>
+        </div>
+
+        <!-- Karachi -->
+        <div class="card">
+          <img src="images/karachi.jpg" alt="Karachi" />
+          <div class="card-content">
+            <h3>Karachi</h3>
+            <p>A vibrant coastal city full of life and diversity.</p>
+          </div>
+        </div>
+
+        <!-- Islamabad -->
+        <div class="card">
+          <img src="images/islamabad.jpg" alt="Islamabad" />
+          <div class="card-content">
+            <h3>Islamabad</h3>
+            <p>The capital city known for greenery and modern planning.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 Explore Pakistan | Designed by Web Development Student</p>
+    </footer>
+
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      const navLinks = document.getElementById("nav-links");
+
+      hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>
